@@ -47,7 +47,6 @@ import componenttest.topology.impl.LibertyServer;
  * Basic test using a kafka broker with TLS enabled
  */
 @RunWith(FATRunner.class)
-@MaximumJavaLevel(javaLevel = 22)
 @SkipJavaSemeruWithFipsEnabled.SkipJavaSemeruWithFipsEnabledRule
 public class KafkaSaslPlainTest {
 

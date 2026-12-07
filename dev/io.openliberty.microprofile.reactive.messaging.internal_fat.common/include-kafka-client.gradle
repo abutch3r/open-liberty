@@ -33,7 +33,7 @@ dependencies {
     kafkaClient3 'org.apache.kafka:kafka-clients:3.5.1'
 
     // Requires Java 11
-    kafkaClient 'org.apache.kafka:kafka-clients:4.0.0'
+    kafkaClient 'org.apache.kafka:kafka-clients:4.4.0'
 }
 
 // Tasks which copy the dependencies to the AutoFVT directory
